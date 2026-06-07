@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AWS Services S3 & Amplify</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Sora:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- ── HEADER ── -->
+    <header>
+      <p class="eyebrow">Amazon Web Services</p>
+      <h1>Cloud Services <span>Overview</span></h1>
+      <p>
+        A quick look at two powerful AWS building blocks what they are and why
+        they matter.
+      </p>
+    </header>
+
+    <!-- ── CARDS ── -->
+    <main>
+      <!-- S3 Card -->
+      <article class="card s3">
+        <div class="card-image">
+          <img
+            src="./images/s3-banner.jpg"
+            alt="Amazon S3"
+            onerror="this.style.display = 'none'"
+          />
+          <div class="icon-overlay">
+            <div class="service-icon" id="s3-icon">
+              <img src="./images/s3.png" alt="S3" />
+            </div>
+            <div class="overlay-label">
+              <span class="code">AWS Storage</span>
+              <span class="name">Amazon S3</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="badge">Simple Storage Service</span>
+          <h2>Object Storage for the Cloud</h2>
+          <p>
+            Amazon S3 (Simple Storage Service) is AWS's flagship object storage
+            platform. It lets you store and retrieve any amount of data from a
+            single file to petabytes from anywhere on the internet, at any time.
+          </p>
+          <p>
+            Data is stored as
+            <strong style="color: #e6edf3">objects</strong> inside
+            <strong style="color: #e6edf3">buckets</strong>. Each object can be
+            up to 5 TB. S3 is used for backups, media hosting, data lakes,
+            static website hosting, and as the backbone of many cloud
+            architectures.
+          </p>
+          <ul class="features">
+            <li>
+              <span class="dot"></span>99.999999999% (11 nines) durability
+            </li>
+            <li>
+              <span class="dot"></span>Versioning, lifecycle rules & access
+              policies
+            </li>
+            <li>
+              <span class="dot"></span>Host static websites directly from a
+              bucket
+            </li>
+            <li>
+              <span class="dot"></span>Integrates with virtually every AWS
+              service
+            </li>
+            <li>
+              <span class="dot"></span>Pay only for what you store and transfer
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Amplify Card -->
+      <article class="card amp">
+        <div class="card-image">
+          <img
+            src="./images/amplify-banner.png"
+            alt="AWS Amplify"
+            onerror="this.style.display = 'none'"
+          />
+          <div class="icon-overlay">
+            <div class="service-icon" id="amplify-icon">
+              <img src="./images/amplify.png" alt="Amplify" />
+            </div>
+            <div class="overlay-label">
+              <span class="code">AWS Frontend</span>
+              <span class="name">AWS Amplify</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="badge">Full-Stack Platform</span>
+          <h2>Build &amp; Deploy Web Apps Fast</h2>
+          <p>
+            AWS Amplify is a complete development platform that helps frontend
+            and mobile developers build full-stack applications on AWS without
+            needing deep cloud expertise.
+          </p>
+          <p>
+            It provides a
+            <strong style="color: #e6edf3"
+              >CLI, UI components, and a CI/CD hosting platform</strong
+            >. Connect your Git repo, and Amplify automatically builds and
+            deploys your app on every push with a global CDN backed by
+            CloudFront and S3.
+          </p>
+          <ul class="features">
+            <li>
+              <span class="dot"></span>Git-based CI/CD deploy on every commit
+            </li>
+            <li>
+              <span class="dot"></span>Built-in auth, APIs, storage &amp;
+              analytics
+            </li>
+            <li>
+              <span class="dot"></span>Preview URLs for every pull request
+            </li>
+            <li>
+              <span class="dot"></span>Supports React, Next.js, Vue, Angular
+              &amp; more
+            </li>
+            <li><span class="dot"></span>Custom domains with free HTTPS/SSL</li>
+          </ul>
+        </div>
+      </article>
+    </main>
+
+    <!-- ── COMPARISON TABLE ── -->
+    <section class="compare">
+      <h3>Side-by-side comparison</h3>
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Amazon S3</th>
+            <th>AWS Amplify</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Primary purpose</td>
+            <td>Object / file storage</td>
+            <td>Full-stack app hosting</td>
+          </tr>
+          <tr>
+            <td>Best for</td>
+            <td>Storing files, media, backups</td>
+            <td>Deploying web &amp; mobile apps</td>
+          </tr>
+          <tr>
+            <td>Deployment</td>
+            <td>Manual bucket management</td>
+            <td>Automatic Git-based CI/CD</td>
+          </tr>
+          <tr>
+            <td>Pricing model</td>
+            <td>Per GB stored + requests</td>
+            <td>Per build minute + hosting GB</td>
+          </tr>
+          <tr>
+            <td>CDN built-in?</td>
+            <td>No (use CloudFront separately)</td>
+            <td>Yes, CloudFront included</td>
+          </tr>
+          <tr>
+            <td>Use together?</td>
+            <td colspan="2" style="color: #8b949e">
+              Yes, Amplify uses S3 under the hood for file storage and static
+              assets
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer>
+      AWS Services Reference · Amazon Web Services, Inc. for internal use
+    </footer>
+  </body>
+</html>
