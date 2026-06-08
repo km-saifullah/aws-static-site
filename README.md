@@ -4,6 +4,8 @@ A step-by-step guide to deploying a static website on Amazon Web Services (AWS) 
 
 This approach is ideal for hosting static websites built with HTML, CSS, JavaScript, and image assets without managing servers or infrastructure.
 
+![Project Architecture](./images/s3-amplify-deployment-architecture.png)
+
 ## Prerequisites
 
 Before getting started, make sure you have:
